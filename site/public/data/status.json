@@ -1,36 +1,36 @@
 {
-  "generated_utc": "2026-12-06T13:47:03Z",
-  "status": "ok",
+  "generated_utc": "2026-12-07T15:54:11Z",
+  "status": "partial",
   "pairs": [
     {
       "pair": "EUR/SEK",
-      "status": "ok",
-      "points": 3054
+      "status": "error",
+      "message": "Failed to fetch EUR/SEK after 3 attempts"
     },
     {
       "pair": "EUR/USD",
       "status": "ok",
-      "points": 3054
+      "points": 3055
     },
     {
       "pair": "EUR/GBP",
       "status": "ok",
-      "points": 3054
+      "points": 3055
     },
     {
       "pair": "EUR/JPY",
       "status": "ok",
-      "points": 3054
+      "points": 3055
     },
     {
       "pair": "EUR/NOK",
-      "status": "ok",
-      "points": 3054
+      "status": "error",
+      "message": "Failed to fetch EUR/NOK after 3 attempts"
     },
     {
       "pair": "EUR/CHF",
-      "status": "ok",
-      "points": 3054
+      "status": "error",
+      "message": "Failed to fetch EUR/CHF after 3 attempts"
     }
   ]
 }
