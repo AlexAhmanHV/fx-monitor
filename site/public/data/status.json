@@ -1,36 +1,36 @@
 {
-  "generated_utc": "2026-12-23T11:41:46Z",
+  "generated_utc": "2026-12-24T11:47:06Z",
   "status": "ok",
   "pairs": [
     {
       "pair": "EUR/SEK",
       "status": "ok",
-      "points": 3066
+      "points": 3067
     },
     {
       "pair": "EUR/USD",
       "status": "ok",
-      "points": 3066
+      "points": 3067
     },
     {
       "pair": "EUR/GBP",
       "status": "ok",
-      "points": 3066
+      "points": 3067
     },
     {
       "pair": "EUR/JPY",
       "status": "ok",
-      "points": 3066
+      "points": 3067
     },
     {
       "pair": "EUR/NOK",
       "status": "ok",
-      "points": 3066
+      "points": 3067
     },
     {
       "pair": "EUR/CHF",
       "status": "ok",
-      "points": 3066
+      "points": 3067
     }
   ]
 }
